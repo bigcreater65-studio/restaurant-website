@@ -4,7 +4,7 @@ export function Footer() {
       <p className="text-lg font-bold">THE URBAN PLATE</p>
       <p className="mx-auto mt-2 max-w-md text-xs text-white/60">
         A concept restaurant website demo designed and built by{' '}
-        <a href="https://abhishek-sain.github.io/bigcreater65/" className="underline hover:text-white" target="_blank" rel="noopener noreferrer">
+        <a href="https://bigcreater65-studio.github.io/website/" className="underline hover:text-white" target="_blank" rel="noopener noreferrer">
           BIGCREATER65
         </a>
         . Not a real restaurant.

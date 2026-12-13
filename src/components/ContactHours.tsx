@@ -34,7 +34,7 @@ export function ContactHours() {
           <h3 className="mt-3 text-sm font-semibold">Get in Touch</h3>
           <p className="mt-2 text-sm text-[var(--color-muted)]">
             Questions about this demo? Reach the team behind it at{' '}
-            <a href="https://abhishek-sain.github.io/bigcreater65/contact/" className="text-[var(--color-accent)] hover:underline" target="_blank" rel="noopener noreferrer">
+            <a href="https://bigcreater65-studio.github.io/website/contact/" className="text-[var(--color-accent)] hover:underline" target="_blank" rel="noopener noreferrer">
               BIGCREATER65
             </a>.
           </p>
